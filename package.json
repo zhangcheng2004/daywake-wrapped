@@ -1,0 +1,28 @@
+{
+  "name": "daywake-wrapped",
+  "version": "1.0.0",
+  "description": "Zero-dependency local CLI to scan your 2026 AI coding tokens & honest prompt-cache net savings across Claude Code, Codex, and Gemini CLI.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "daywake-wrapped": "./bin/daywake-wrapped.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "ai-coding",
+    "token-usage",
+    "prompt-cache",
+    "wrapped",
+    "daywake"
+  ],
+  "homepage": "https://daywake.website/en/?ref=cli",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhangcheng2004/daywake-wrapped.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
